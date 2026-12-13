@@ -24,27 +24,31 @@ color:var(--sub);font-size:13px}
 </head>
 <body>
 <main>
-<nav><a href="index.html">Legal index</a> <a href="taogram-terms.html">Terms of Use</a></nav>
+<nav><a href="index.html">Legal index</a> <a href="taogram-terms.html">Terms of Use</a> <a href="taogram-support.html">Support</a></nav>
 <h1>Privacy Policy</h1>
-<p class="meta">TAOGRAM · Last updated: 17 November 2026</p>
+<p class="meta">TAOGRAM · Last updated: 13 December 2026</p>
 
-<p>TAOGRAM is a piece of interactive folk art that runs entirely on your device. We do not operate a server that receives your data, and there is no account to create.</p>
+<p>TAOGRAM is a piece of interactive folk art that runs primarily on your device. We do not operate a server that receives your data, and there is no account to create. If you use iCloud, your private ritual data may sync through Apple CloudKit as described below; we cannot access it.</p>
 
 <h2>What we collect</h2>
-<p><strong>Nothing.</strong> The app contains no analytics SDK, no advertising SDK, no crash-reporting SDK, and no tracking of any kind. We do not collect personal information, device identifiers, or usage data.</p>
+<p><strong>Nothing.</strong> The app contains no analytics SDK, no advertising SDK, no crash-reporting SDK, and no tracking of any kind. We do not collect personal information, device identifiers, or usage data. Data stored in your own private iCloud database is not accessible to us.</p>
 
-<h2>What stays on your device</h2>
+<h2>What stays on your device and in your iCloud</h2>
 <ul>
-<li><strong>Your written intention.</strong> The phrase you type is stored only in the app's local database on your device, and is never transmitted anywhere.</li>
-<li><strong>Ritual progress.</strong> The seven-day state of each paper is stored locally. A small read-only snapshot is shared with the TAOGRAM home-screen widget through an Apple App Group container on the same device.</li>
-<li><strong>Your seal image.</strong> A 512 × 512 image is generated on your device. It leaves the app only when you tap Share or Save to Photos.</li>
+<li><strong>Your written intention.</strong> The phrase you type is stored in the app's local database on your device. If iCloud sync is enabled for TAOGRAM, it is also stored in your private iCloud database through Apple CloudKit; we cannot read, access, or transfer it.</li>
+<li><strong>Ritual progress.</strong> The seven-day state of each paper is stored locally. If iCloud sync is enabled, it is also stored in your private iCloud database. A small read-only snapshot is shared with the TAOGRAM home-screen widget through an Apple App Group container on the same device.</li>
+<li><strong>Your seal image.</strong> A 512 × 512 image is generated on your device. It leaves the app when you tap Share or Save to Photos. If iCloud sync is enabled, the seal record and its image may also be stored in your private iCloud database so the seal can be restored on your other devices.</li>
 </ul>
+
+<h2>iCloud</h2>
+<p>If you are signed in to iCloud and iCloud is enabled for TAOGRAM, ritual progress, your written intention, and the seal record may sync to your private iCloud database through Apple CloudKit. This data is stored in your own iCloud account, not on a server operated by us, and we cannot access it. You can turn off iCloud for TAOGRAM in iOS Settings at any time. If iCloud is unavailable, the app stores the same data locally on your device.</p>
 
 <h2>Permissions and why</h2>
 <ul>
 <li><strong>Location (while using the app).</strong> Used only to read the compass heading during the seventh-day step, so the on-screen compass can follow the direction you turn. No coordinate is requested, stored, or transmitted.</li>
 <li><strong>Microphone.</strong> Used only during the ash step to detect gentle airflow so the ash can be blown away. Audio is measured in memory and discarded immediately. Nothing is recorded, saved, or transmitted.</li>
 <li><strong>Photos (add only).</strong> Used only when you tap Save to Photos to export your seal or your film.</li>
+<li><strong>Face ID / Touch ID.</strong> Used only for the optional local "private wish lock". The system verifies you; the app never receives or stores biometric data.</li>
 <li><strong>Notifications.</strong> Used only for the single local reminder on the seventh day. No push server is involved.</li>
 </ul>
 <p>You can decline any permission. The ritual remains completable: an on-screen alternative is provided for the compass, and the ash can also be cleared with a swipe.</p>
@@ -59,7 +63,7 @@ color:var(--sub);font-size:13px}
 <p>If this policy changes, the updated version will be posted on this page with a new date.</p>
 
 <h2>Contact</h2>
-<p>Questions: <a href="mailto:michael.ma3339@gmail.com">michael.ma3339@gmail.com</a></p>
+<p>Questions: <a href="mailto:michael.ma3339@gmail.com">michael.ma3339@gmail.com</a> · <a href="taogram-support.html">Support</a></p>
 
 <footer>© 2026 TAOGRAM</footer>
 </main>
