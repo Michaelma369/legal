@@ -26,7 +26,7 @@ color:var(--sub);font-size:13px}
 <main>
 <nav><a href="index.html">Legal index</a> <a href="taogram-terms.html">Terms of Use</a> <a href="taogram-support.html">Support</a></nav>
 <h1>Privacy Policy</h1>
-<p class="meta">TAOGRAM · Last updated: 13 December 2026</p>
+<p class="meta">TAOGRAM · Last updated: 15 December 2026</p>
 
 <p>TAOGRAM is a piece of interactive folk art that runs primarily on your device. We do not operate a server that receives your data, and there is no account to create. If you use iCloud, your private ritual data may sync through Apple CloudKit as described below; we cannot access it.</p>
 
@@ -37,7 +37,8 @@ color:var(--sub);font-size:13px}
 <ul>
 <li><strong>Your written intention.</strong> The phrase you type is stored in the app's local database on your device. If iCloud sync is enabled for TAOGRAM, it is also stored in your private iCloud database through Apple CloudKit; we cannot read, access, or transfer it.</li>
 <li><strong>Ritual progress.</strong> The seven-day state of each paper is stored locally. If iCloud sync is enabled, it is also stored in your private iCloud database. A small read-only snapshot is shared with the TAOGRAM home-screen widget through an Apple App Group container on the same device.</li>
-<li><strong>Your seal image.</strong> A 512 × 512 image is generated on your device. It leaves the app when you tap Share or Save to Photos. If iCloud sync is enabled, the seal record and its image may also be stored in your private iCloud database so the seal can be restored on your other devices.</li>
+<li><strong>A random local identifier.</strong> On first launch the app creates a random identifier and keeps it in the iOS Keychain on this device. It is not an account, is not used for tracking, and is never sent to us.</li>
+<li><strong>Your seal image.</strong> A 512 × 512 seal image is generated on your device and cached in the app's local storage; a small copy is written to the shared App Group container for the TAOGRAM widget. If iCloud sync is enabled, the seal record and its image may also be stored in your private iCloud database so the seal can be restored on your other devices. With Seal Atelier, a 1024 × 1024 transparent export is generated on device. The image leaves the app only when you tap Share or Save to Photos.</li>
 </ul>
 
 <h2>iCloud</h2>
@@ -45,9 +46,9 @@ color:var(--sub);font-size:13px}
 
 <h2>Permissions and why</h2>
 <ul>
-<li><strong>Location (while using the app).</strong> Used only to read the compass heading during the seventh-day step, so the on-screen compass can follow the direction you turn. No coordinate is requested, stored, or transmitted.</li>
+<li><strong>Location (while using the app).</strong> Used only to read the compass heading when you choose a facing direction during placement and during the seventh-day step, so the on-screen compass can follow the direction you turn. No coordinate is requested, stored, or transmitted.</li>
 <li><strong>Microphone.</strong> Used only during the ash step to detect gentle airflow so the ash can be blown away. Audio is measured in memory and discarded immediately. Nothing is recorded, saved, or transmitted.</li>
-<li><strong>Photos (add only).</strong> Used only when you tap Save to Photos to export your seal or your film.</li>
+<li><strong>Photos (add only).</strong> Used only when you tap Save to Photos to save a seal image.</li>
 <li><strong>Face ID / Touch ID.</strong> Used only for the optional local "private wish lock". The system verifies you; the app never receives or stores biometric data.</li>
 <li><strong>Notifications.</strong> Used only for two local notifications: a quiet passive nudge on the fourth day (cancelled if you open the app on days 2–4) and the reminder on the seventh day. No push server is involved.</li>
 </ul>
