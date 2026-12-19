@@ -26,36 +26,56 @@ color:var(--sub);font-size:13px}
 <main>
 <nav><a href="index.html">Legal index</a> <a href="taogram-terms.html">Terms of Use</a> <a href="taogram-support.html">Support</a></nav>
 <h1>Privacy Policy</h1>
-<p class="meta">TAOGRAM · Last updated: 15 December 2026</p>
+<p class="meta">TAOGRAM · Last updated: 19 December 2026</p>
 
-<p>TAOGRAM is a piece of interactive folk art that runs primarily on your device. We do not operate a server that receives your data, and there is no account to create. If you use iCloud, your private ritual data may sync through Apple CloudKit as described below; we cannot access it.</p>
+<p>TAOGRAM is a piece of interactive folk art that runs on your device. We do not operate a server that receives your data, there is no account to create, and there is no sign-in. If you use iCloud, your private ritual data may sync through Apple CloudKit as described below; we cannot access it.</p>
 
 <h2>What we collect</h2>
-<p><strong>Nothing.</strong> The app contains no analytics SDK, no advertising SDK, no crash-reporting SDK, and no tracking of any kind. We do not collect personal information, device identifiers, or usage data. Data stored in your own private iCloud database is not accessible to us.</p>
+<p><strong>Nothing.</strong> The app contains no analytics SDK, no advertising SDK, no crash-reporting SDK, and no tracking of any kind. We do not collect personal information, device identifiers, or usage data, and we do not sell or share data with third parties. The App Store privacy label for TAOGRAM is <em>Data Not Collected</em>.</p>
 
-<h2>What stays on your device and in your iCloud</h2>
+<h2>Data stored on your device</h2>
+<p>The app stores the following on your device so the ritual keeps working offline and between launches:</p>
 <ul>
-<li><strong>Your written intention.</strong> The phrase you type is stored in the app's local database on your device. If iCloud sync is enabled for TAOGRAM, it is also stored in your private iCloud database through Apple CloudKit; we cannot read, access, or transfer it.</li>
-<li><strong>Ritual progress.</strong> The seven-day state of each paper is stored locally. If iCloud sync is enabled, it is also stored in your private iCloud database. A small read-only snapshot is shared with the TAOGRAM home-screen widget through an Apple App Group container on the same device.</li>
-<li><strong>A random local identifier.</strong> On first launch the app creates a random identifier and keeps it in the iOS Keychain on this device. It is not an account, is not used for tracking, and is never sent to us.</li>
-<li><strong>Your seal image.</strong> A 512 × 512 seal image is generated on your device and cached in the app's local storage; a small copy is written to the shared App Group container for the TAOGRAM widget. If iCloud sync is enabled, the seal record and its image may also be stored in your private iCloud database so the seal can be restored on your other devices. With Seal Atelier, a 1024 × 1024 transparent export is generated on device. The image leaves the app only when you tap Share or Save to Photos.</li>
+<li><strong>Your written intention.</strong> The optional phrase you type is stored in the app's local database on your device.</li>
+<li><strong>Ritual progress.</strong> The state of each paper — lineage, paper style, daily actions, return and incense counts, placement, compass and burning state, and timestamps — is stored locally in the app's database.</li>
+<li><strong>Seal records and images.</strong> Your forged seal (a 512 × 512 PNG, plus a 1024 × 1024 transparent export when you create one) is generated on your device and stored locally with its record.</li>
+<li><strong>Generated film and exports.</strong> A 15-second ritual film and seal images may be generated into the app's local storage. They leave the app only when you tap Share or Save to Photos.</li>
+<li><strong>A random local identifier.</strong> On first launch the app creates a random identifier and keeps it in the iOS Keychain on this device only (not synced to iCloud Keychain and not included in device backups). It is not an account, is not used for tracking, and is never sent to us.</li>
+<li><strong>Widget and Live Activity data.</strong> A small read-only snapshot (lineage, day, progress, status, and timestamps — not your written intention) and a small seal image copy are shared with the TAOGRAM home-screen widget through an Apple App Group container on the same device. During an incense session, the start and end time may be shown in a system Live Activity on your lock screen; this is managed by iOS on your device.</li>
+<li><strong>Preferences.</strong> Local settings such as your chosen lineage, paper style, private-wish lock preference, and one-time hint flags are stored on the device.</li>
 </ul>
+<p>We do not receive any of this data.</p>
 
-<h2>iCloud</h2>
-<p>If you are signed in to iCloud and iCloud is enabled for TAOGRAM, ritual progress, your written intention, and the seal record may sync to your private iCloud database through Apple CloudKit. This data is stored in your own iCloud account, not on a server operated by us, and we cannot access it. You can turn off iCloud for TAOGRAM in iOS Settings at any time. If iCloud is unavailable, the app stores the same data locally on your device.</p>
+<h2>iCloud and CloudKit</h2>
+<p>If you are signed in to iCloud and iCloud is enabled for TAOGRAM, your ritual progress, written intention, and seal records and images sync to your private iCloud database through Apple CloudKit. This data is stored in your own iCloud account, not on a server operated by us, and we cannot read, access, or transfer it.</p>
+<p>The app registers for silent remote notifications solely so Apple CloudKit can tell your device when your private iCloud data changes. There is no developer push server, no marketing push, and no developer notification. You can turn off iCloud for TAOGRAM in iOS Settings at any time; if iCloud is unavailable, the app stores the same data locally on your device.</p>
 
 <h2>Permissions and why</h2>
 <ul>
-<li><strong>Location (while using the app).</strong> Used only to read the compass heading when you choose a facing direction during placement and during the seventh-day step, so the on-screen compass can follow the direction you turn. No coordinate is requested, stored, or transmitted.</li>
-<li><strong>Microphone.</strong> Used only during the ash step to detect gentle airflow so the ash can be blown away. Audio is measured in memory and discarded immediately. Nothing is recorded, saved, or transmitted.</li>
-<li><strong>Photos (add only).</strong> Used only when you tap Save to Photos to save a seal image.</li>
-<li><strong>Face ID / Touch ID.</strong> Used only for the optional local "private wish lock". The system verifies you; the app never receives or stores biometric data.</li>
-<li><strong>Notifications.</strong> Used only for two local notifications: a quiet passive nudge on the fourth day (cancelled if you open the app on days 2–4) and the reminder on the seventh day. No push server is involved.</li>
+<li><strong>Location (while using the app).</strong> Used only to read the compass heading when you choose a facing direction during placement and during the seventh-day compass step, so the on-screen compass can follow the direction you turn. No GPS coordinates are requested, stored, or transmitted.</li>
+<li><strong>Motion and orientation.</strong> Used to sense how you tilt the phone — subtle reflections on the ink and, from Day 3, backlight through the paper. The readings are processed in memory and are not stored or transmitted.</li>
+<li><strong>Microphone.</strong> Used only during the ash step after you light the paper, to detect gentle airflow so the ash can be blown away. Audio is measured in memory for volume only and discarded immediately. Nothing is recorded, saved, or transmitted.</li>
+<li><strong>Photos (add only).</strong> Used only when you tap Save to Photos to save a seal image to your photo library. The app cannot read your existing photos.</li>
+<li><strong>Face ID / Touch ID.</strong> Used only for the optional local private-wish lock. The system verifies you; the app never receives or stores biometric data.</li>
+<li><strong>Notifications.</strong> Used for up to two local reminders: a quiet passive nudge on the fourth day (cancelled if you open the app on days 2–4) and the reminder on the seventh day. These are scheduled on your device. As noted above, the app also registers for silent CloudKit notifications; no developer push server is involved.</li>
 </ul>
-<p>You can decline any permission. The ritual remains completable: an on-screen alternative is provided for the compass, and the ash can also be cleared with a swipe.</p>
+<p>You can decline any permission or turn it off later in iOS Settings. The ritual remains completable: an on-screen fallback is provided for the compass, and the ash can also be cleared with a swipe.</p>
 
-<h2>Purchases</h2>
-<p>In-app purchases are processed by Apple. We do not receive or store your payment details. Apple's handling of that data is described in Apple's own Privacy Policy.</p>
+<h2>Sharing and third parties</h2>
+<p>We do not sell, rent, or share personal data. The app contains no third-party analytics, advertising, or tracking SDKs and does not track you across other apps or websites. Data reaches another party only in these cases, at your direction:</p>
+<ul>
+<li><strong>Apple</strong> — iCloud sync (CloudKit), App Store in-app purchases (processed by Apple; we never receive your payment details), system notifications, and Photos when you save an image.</li>
+<li><strong>Share sheet</strong> — when you choose Share, the item you selected is passed to the destination you pick.</li>
+</ul>
+<p>Apple's handling of data is described in Apple's own Privacy Policy.</p>
+
+<h2>Retention and your choices</h2>
+<ul>
+<li>Local app data remains on your device until you delete it or delete the app.</li>
+<li>iCloud copies remain in your private iCloud account under your control; you can stop syncing or manage/delete the app's iCloud data through your iOS iCloud settings, and turning off iCloud leaves the app working locally.</li>
+<li>You can revoke any permission in iOS Settings at any time.</li>
+<li>Because we do not collect data on any server, there is no developer-held data to request or delete. Questions about the app's local data can be sent to the contact below.</li>
+</ul>
 
 <h2>Children</h2>
 <p>The app is not directed at children under 13 and collects no data from anyone.</p>
